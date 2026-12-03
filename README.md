@@ -52,39 +52,6 @@ Node.js와 FastAPI를 활용한 서버 개발 경험을 바탕으로
 
 ---
 
-# 🚀 Featured Projects
-
-## 🔎 MarkCloud
-
-> **FastAPI 기반 상표 데이터 검색 API**
-
-🔗 https://github.com/keonsoonpark4798/mark-cloud
-
-**Tech Stack**
-
-`Python` `FastAPI` `RapidFuzz`
-
-### What I did
-
-* 상표명 기반 검색 API 구현
-* 상품 코드 및 상품명 검색 기능 구현
-* 부분 일치 및 유사도 기반 검색 지원
-* Pagination을 통한 검색 결과 처리
-* 입력 데이터 정규화를 통한 검색 정확도 개선
-* 대량 데이터 환경을 고려한 데이터 로딩 구조 설계
-
-### Problem Solving
-
-상품 코드가 `9`, `09`처럼 서로 다른 형식으로 입력되면서
-동일한 코드임에도 검색 결과가 달라지는 문제가 있었습니다.
-
-입력 값을 동일한 형식으로 정규화하여 검색하도록 개선해
-사용자의 입력 형식과 관계없이 동일한 결과를 반환하도록 수정했습니다.
-
-또한 요청마다 데이터 파일을 읽을 경우 발생할 수 있는 Disk I/O 비용을 줄이기 위해
-서버 실행 시 데이터를 메모리에 로딩하고 재사용하도록 구조를 개선했습니다.
-
----
 
 ## 🏢 Groupware Vacation Management
 
